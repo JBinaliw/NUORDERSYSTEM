@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".DashboardActivity">
+
+
+    <TextView
+        android:id="@+id/tvIcedTea3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="Iced Tea  •  ₱35"
+        android:textColor="#006064"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="@+id/rowIcedTea"
+        app:layout_constraintStart_toEndOf="@+id/imgIcedTea"
+        app:layout_constraintTop_toTopOf="@+id/rowIcedTea"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <TextView
+        android:id="@+id/tvHeader"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#0097A7"
+        android:gravity="center"
+        android:paddingTop="20dp"
+        android:paddingBottom="20dp"
+        android:text="NU Ordering System"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="20dp"
+        android:text="Welcome, student!"
+        android:textColor="#006064"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvHeader" />
+
+    <TextView
+        android:id="@+id/tvPrompt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Choose your food"
+        android:textColor="#006064"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@+id/tvWelcome"
+        app:layout_constraintTop_toBottomOf="@+id/tvWelcome" />
+
+    <View
+        android:id="@+id/rowBurger"
+        android:layout_width="0dp"
+        android:layout_height="96dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="28dp"
+        android:layout_marginEnd="16dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tvPrompt" />
+
+    <ImageView
+        android:id="@+id/imgBurger"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="8dp"
+        android:contentDescription="Burger"
+        android:scaleType="fitCenter"
+        android:src="@drawable/burger"
+        app:layout_constraintBottom_toBottomOf="@+id/rowBurger"
+        app:layout_constraintStart_toStartOf="@+id/rowBurger"
+        app:layout_constraintTop_toTopOf="@+id/rowBurger" />
+
+
+    <TextView
+        android:id="@+id/tvBurger"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="Burger  •  ₱65"
+        android:textColor="#006064"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="@+id/rowBurger"
+        app:layout_constraintStart_toEndOf="@+id/imgBurger"
+        app:layout_constraintTop_toTopOf="@+id/rowBurger"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <View
+        android:id="@+id/rowFries"
+        android:layout_width="0dp"
+        android:layout_height="96dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/rowBurger" />
+
+    <ImageView
+        android:id="@+id/imgFries"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="8dp"
+        android:contentDescription="Fries"
+        android:scaleType="fitCenter"
+        android:src="@drawable/fries"
+        app:layout_constraintBottom_toBottomOf="@+id/rowFries"
+        app:layout_constraintStart_toStartOf="@+id/rowFries"
+        app:layout_constraintTop_toTopOf="@+id/rowFries" />
+
+    <TextView
+        android:id="@+id/tvFries"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="Fries  •  ₱45"
+        android:textColor="#006064"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="@+id/rowFries"
+        app:layout_constraintStart_toEndOf="@+id/imgFries"
+        app:layout_constraintTop_toTopOf="@+id/rowFries"
+        app:layout_constraintVertical_bias="0.5" />
+
+    <View
+        android:id="@+id/rowIcedTea"
+        android:layout_width="0dp"
+        android:layout_height="96dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/rowFries" />
+
+    <ImageView
+        android:id="@+id/imgIcedTea"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="8dp"
+        android:contentDescription="Iced Tea"
+        android:scaleType="fitCenter"
+        android:src="@drawable/icetea"
+        app:layout_constraintBottom_toBottomOf="@+id/rowIcedTea"
+        app:layout_constraintStart_toStartOf="@+id/rowIcedTea"
+        app:layout_constraintTop_toTopOf="@+id/rowIcedTea"
+        app:layout_constraintVertical_bias="0.437" />
+
+    <Button
+        android:id="@+id/btnViewOrder"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginEnd="16dp"
+        android:text="VIEW ORDER"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/rowIcedTea" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

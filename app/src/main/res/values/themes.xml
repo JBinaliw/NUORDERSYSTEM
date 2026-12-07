@@ -6,4 +6,7 @@
     </style>
 
     <style name="Theme.NUORDERSYSTEM" parent="Base.Theme.NUORDERSYSTEM" />
+    <color name="cyan_primary">#0097A7</color>
+    <color name="cyan_dark">#006064</color>
+    <color name="cyan_light">#E0F7FA</color>
 </resources>
