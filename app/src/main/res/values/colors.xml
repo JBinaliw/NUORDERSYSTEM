@@ -2,4 +2,6 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="nu_navy">#0B2559</color>
+    <color name="nu_field">#ECF0F2</color>
 </resources>

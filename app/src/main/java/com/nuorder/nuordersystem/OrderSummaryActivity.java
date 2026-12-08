@@ -2,6 +2,7 @@ package com.nuorder.nuordersystem;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
 import android.widget.Button;
 import android.widget.TextView;
 
@@ -17,9 +18,9 @@ public class OrderSummaryActivity extends AppCompatActivity {
         setContentView(R.layout.activity_summary);
 
         TextView tvItems = findViewById(R.id.tvItems);
-        TextView tvTotal = findViewById(R.id.tvTotal);
+        TextView tvPrice = findViewById(R.id.tvPrice);
         TextView tvCustomer = findViewById(R.id.tvCustomer);
-        Button btnShare = findViewById(R.id.btnShare);
+        Button btnShareOrder = findViewById(R.id.btnShareOrder);
 
         String username = getIntent().getStringExtra("username");
         String items = getIntent().getStringExtra("items");
@@ -30,18 +31,27 @@ public class OrderSummaryActivity extends AppCompatActivity {
 
         final String finalItems = items;
         final String finalUser = username;
-        final String totalText = String.format(Locale.US, "₱%.2f", (double) total);
+        final String priceText = String.format(Locale.US, "Price: ₱%.2f", (double) total);
+        final String customerText = "Customer: " + finalUser;
 
         tvItems.setText(finalItems);
-        tvTotal.setText("Total: " + totalText);
-        tvCustomer.setText("Customer: " + finalUser);
+        tvPrice.setText(priceText);
+        tvCustomer.setText(customerText);
 
-        btnShare.setOnClickListener(v -> {
-            Intent share = new Intent(Intent.ACTION_SEND);
-            share.setType("text/plain");
-            share.putExtra(Intent.EXTRA_TEXT,
-                    "Order for " + finalUser + ": " + finalItems + " (Total: " + totalText + ")");
-            startActivity(Intent.createChooser(share, "Share Order"));
+        // Text na ishe-share sa susunod na screen
+        final String orderText = "NU Ordering System\n"
+                + "Order Summary\n"
+                + finalItems + "\n"
+                + priceText + "\n"
+                + customerText;
+
+        btnShareOrder.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(OrderSummaryActivity.this, ShareorderActivity.class);
+                intent.putExtra("orderText", orderText);
+                startActivity(intent);
+            }
         });
     }
 }
